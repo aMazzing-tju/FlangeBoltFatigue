@@ -1,4 +1,3 @@
-
 import os
 import random
 import copy
@@ -24,7 +23,7 @@ import matplotlib.pyplot as plt
 plt.rcParams['font.family'] = 'Arial'
 
 RANDOM_SEED = 42
-TEST_SIZE = 0.1  # 实际为验证集比例，不是独立测试集比例
+TEST_SIZE = 0.1 
 
 EPOCHS = 150
 BATCH_SIZE = 32
